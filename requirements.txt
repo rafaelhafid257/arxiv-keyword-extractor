@@ -1,0 +1,7 @@
+streamlit
+arxiv
+pymupdf
+nltk
+networkx
+matplotlib
+scipy
